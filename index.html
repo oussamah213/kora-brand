@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kora — The Personal Edit</title>
+  <meta name="description" content="Kora is a small, slowly chosen edit of coats, knits and everyday essentials in cream, camel and cocoa. Free shipping over $150.">
+  <meta name="theme-color" content="#fbf8f3">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231b1714'/%3E%3Ctext x='50%25' y='58%25' font-family='Georgia,serif' font-size='38' font-weight='600' fill='%23f5f0e7' text-anchor='middle'%3Ek%3C/text%3E%3Ccircle cx='46' cy='42' r='4' fill='%23fd560f'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- SVG icon sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.9c0 5.6-7.5 10.2-7.5 10.2Z"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-caret" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M5 7h14M10 7V5h4v2M7 7l1 12h8l1-12"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 6h11v10H3zM14 9h4l3 3v4h-7z"/><circle cx="7" cy="17.5" r="1.7"/><circle cx="17.5" cy="17.5" r="1.7"/></symbol>
+    <symbol id="i-return" viewBox="0 0 24 24"><path d="M4 9h11a4.5 4.5 0 0 1 0 9H9"/><path d="m8 5-4 4 4 4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.5 19 6v5.5c0 4.3-3 7.6-7 9-4-1.4-7-4.7-7-9V6l7-2.5Z"/><path d="m9 12 2.2 2.2L15.2 10"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.5h16v11H10l-4.5 3.5v-3.5H4z"/><path d="M8 10h8M8 13h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  </svg>
+
+  <!-- Announcement bar -->
+  <div class="announce">
+    <div class="container announce__inner">
+      <span>Free shipping over $150</span>
+      <span class="announce__dot" aria-hidden="true"></span>
+      <span class="announce__mid">30-day easy returns</span>
+      <span class="announce__dot announce__mid" aria-hidden="true"></span>
+      <span>Mid-season sale — up to 30% off</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <button class="icon-btn header__menu" id="menuBtn" aria-label="Open menu" aria-controls="navDrawer" aria-expanded="false">
+        <svg class="icon"><use href="#i-menu"/></svg>
+      </button>
+
+      <a class="brand" href="#top" aria-label="Kora — home">
+        <span class="brand__word">kora</span><span class="brand__dot">.</span>
+        <span class="brand__sub">The personal edit</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#edit" data-filter-link="all">New in</a></li>
+
+          <li class="mega-parent">
+            <a class="nav__link" href="#edit" data-filter-link="all" aria-haspopup="true">
+              Women <svg class="icon icon--xs caret"><use href="#i-caret"/></svg>
+            </a>
+            <div class="mega">
+              <div class="mega__cols">
+                <div class="mega__col">
+                  <p class="mega__title">Clothing</p>
+                  <ul>
+                    <li><a href="#edit" data-filter-link="tops">Tops &amp; blouses</a></li>
+                    <li><a href="#edit" data-filter-link="outerwear">Outerwear</a></li>
+                    <li><a href="#edit" data-filter-link="knitwear">Knitwear</a></li>
+                    <li><a href="#edit" data-filter-link="essentials">Essentials</a></li>
+                  </ul>
+                </div>
+                <div class="mega__col">
+                  <p class="mega__title">Featured</p>
+                  <ul>
+                    <li><a href="#edit" data-filter-link="all">New arrivals</a></li>
+                    <li><a href="#edit" data-filter-link="saved">Saved pieces</a></li>
+                    <li><a href="#flash">The mid-season sale</a></li>
+                    <li><a href="#journal">The journal</a></li>
+                  </ul>
+                </div>
+                <a class="mega__promo" href="#categories">
+                  <img src="assets/img/cat-neutral.jpg" alt="Woman in a cream knit vest in a warm neutral tone" loading="lazy" width="880" height="1184">
+                  <span class="mega__promo-text">
+                    <span class="mega__promo-tag">The neutral edit</span>
+                    <span class="mega__promo-name">12 pieces, one palette</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </li>
+
+          <li class="mega-parent">
+            <a class="nav__link" href="#edit" data-filter-link="all" aria-haspopup="true">
+              Men <svg class="icon icon--xs caret"><use href="#i-caret"/></svg>
+            </a>
+            <div class="mega">
+              <div class="mega__cols">
+                <div class="mega__col">
+                  <p class="mega__title">Clothing</p>
+                  <ul>
+                    <li><a href="#edit" data-filter-link="outerwear">Coats &amp; jackets</a></li>
+                    <li><a href="#edit" data-filter-link="knitwear">Knitwear</a></li>
+                    <li><a href="#edit" data-filter-link="essentials">Shirts</a></li>
+                    <li><a href="#edit" data-filter-link="tops">Tees</a></li>
+                  </ul>
+                </div>
+                <div class="mega__col">
+                  <p class="mega__title">Featured</p>
+                  <ul>
+                    <li><a href="#edit" data-filter-link="all">New arrivals</a></li>
+                    <li><a href="#categories">The capsule</a></li>
+                    <li><a href="#journal">Notes from the studio</a></li>
+                  </ul>
+                </div>
+                <a class="mega__promo" href="#categories">
+                  <img src="assets/img/cat-men.jpg" alt="Man in a camel overcoat in golden light" loading="lazy" width="880" height="1184">
+                  <span class="mega__promo-text">
+                    <span class="mega__promo-tag">Men's capsule</span>
+                    <span class="mega__promo-name">Built for cold light</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </li>
+
+          <li><a class="nav__link" href="#categories" data-filter-link="all">Essentials</a></li>
+          <li><a class="nav__link nav__link--sale" href="#flash">Sale</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" id="searchBtn" aria-label="Search" aria-controls="searchPanel" aria-expanded="false">
+          <svg class="icon"><use href="#i-search"/></svg>
+        </button>
+        <button class="icon-btn" id="wishBtn" aria-label="Show saved pieces">
+          <svg class="icon"><use href="#i-heart"/></svg>
+          <span class="count" id="wishCount" hidden>0</span>
+        </button>
+        <button class="icon-btn" id="cartBtn" aria-label="Open bag" aria-controls="cartDrawer" aria-expanded="false">
+          <svg class="icon"><use href="#i-bag"/></svg>
+          <span class="count" id="cartCount" hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero__media">
+        <img src="assets/img/hero.jpg" alt="Woman in a terracotta wool coat standing in warm golden light" width="1392" height="752" fetchpriority="high">
+      </div>
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow reveal">FW 2026 · The personal edit — Vol. 01</p>
+          <h1 class="hero__title reveal" id="heroTitle">Dressed in<br><em>warm light.</em></h1>
+          <p class="hero__lead reveal">Fewer pieces, chosen slowly. A 48-piece edit of coats, knits and everyday essentials in a palette of cream, camel and cocoa.</p>
+          <div class="hero__cta reveal">
+            <a class="btn btn--primary" href="#edit">
+              Shop the edit <svg class="icon icon--sm"><use href="#i-arrow"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#journal">Read the lookbook</a>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero__pick reveal" aria-label="Editor's pick">
+        <img src="assets/img/p10.webp" alt="Sleeveless knit vest in cream" width="800" height="1000" loading="lazy">
+        <div class="hero__pick-info">
+          <span class="hero__pick-tag">Editor's pick</span>
+          <button class="hero__pick-name" type="button" data-quick="vest">Sleeveless Knit Vest</button>
+          <span class="hero__pick-price">$78.00 <s>$96.00</s></span>
+        </div>
+        <button class="hero__pick-add" type="button" data-add="vest" aria-label="Add Sleeveless Knit Vest to bag">
+          <svg class="icon icon--sm"><use href="#i-plus"/></svg>
+        </button>
+      </aside>
+    </section>
+
+    <!-- Trust strip -->
+    <section class="trust" aria-label="Store services">
+      <div class="container trust__grid">
+        <div class="trust__item">
+          <span class="trust__icon"><svg class="icon"><use href="#i-truck"/></svg></span>
+          <span><strong>Free shipping over $150</strong><small>Dispatched in 1–2 working days</small></span>
+        </div>
+        <div class="trust__item">
+          <span class="trust__icon"><svg class="icon"><use href="#i-return"/></svg></span>
+          <span><strong>30-day easy returns</strong><small>No questions, prepaid label</small></span>
+        </div>
+        <div class="trust__item">
+          <span class="trust__icon"><svg class="icon"><use href="#i-shield"/></svg></span>
+          <span><strong>Secure checkout</strong><small>Encrypted payments, every time</small></span>
+        </div>
+        <div class="trust__item">
+          <span class="trust__icon"><svg class="icon"><use href="#i-chat"/></svg></span>
+          <span><strong>Care, any time</strong><small>Real people, 7 days a week</small></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section" id="categories" aria-labelledby="catTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Top collections</p>
+            <h2 id="catTitle">Shop by <em>mood.</em></h2>
+          </div>
+          <a class="link-more" href="#edit">Browse all pieces <svg class="icon icon--sm"><use href="#i-arrow-up"/></svg></a>
+        </div>
+
+        <div class="cats">
+          <a class="cat reveal" href="#edit" data-filter-link="tops">
+            <img src="assets/img/cat-women.jpg" alt="Woman in a cream knit dress in soft window light" loading="lazy" width="880" height="1184">
+            <span class="cat__shade" aria-hidden="true"></span>
+            <span class="cat__content">
+              <span class="cat__text">
+                <span class="cat__tag">Women's edit · 64 pieces</span>
+                <span class="cat__name">Soft structure</span>
+              </span>
+              <span class="cat__arrow"><svg class="icon icon--sm"><use href="#i-arrow-up"/></svg></span>
+            </span>
+          </a>
+          <a class="cat reveal" href="#edit" data-filter-link="outerwear">
+            <img src="assets/img/cat-men.jpg" alt="Man in a camel overcoat leaning on a warm stone wall" loading="lazy" width="880" height="1184">
+            <span class="cat__shade" aria-hidden="true"></span>
+            <span class="cat__content">
+              <span class="cat__text">
+                <span class="cat__tag">Men's capsule · 48 pieces</span>
+                <span class="cat__name">Camel &amp; cocoa</span>
+              </span>
+              <span class="cat__arrow"><svg class="icon icon--sm"><use href="#i-arrow-up"/></svg></span>
+            </span>
+          </a>
+          <a class="cat reveal" href="#edit" data-filter-link="knitwear">
+            <img src="assets/img/cat-neutral.jpg" alt="Woman in a cream knit vest over a white shirt and grey trousers by a window" loading="lazy" width="880" height="1184">
+            <span class="cat__shade" aria-hidden="true"></span>
+            <span class="cat__content">
+              <span class="cat__text">
+                <span class="cat__tag">The neutral edit · 22 pieces</span>
+                <span class="cat__name">Quiet layers</span>
+              </span>
+              <span class="cat__arrow"><svg class="icon icon--sm"><use href="#i-arrow-up"/></svg></span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product edit -->
+    <section class="section section--tight" id="edit" aria-labelledby="editTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">The edit</p>
+            <h2 id="editTitle">Chosen for the <em>season.</em></h2>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Filter pieces">
+            <button class="tab" role="tab" aria-selected="true" data-filter="all">All</button>
+            <button class="tab" role="tab" aria-selected="false" data-filter="tops">Tops</button>
+            <button class="tab" role="tab" aria-selected="false" data-filter="outerwear">Outerwear</button>
+            <button class="tab" role="tab" aria-selected="false" data-filter="knitwear">Knitwear</button>
+            <button class="tab" role="tab" aria-selected="false" data-filter="essentials">Essentials</button>
+            <button class="tab tab--saved" role="tab" aria-selected="false" data-filter="saved">
+              Saved <span class="tab__count" id="savedTabCount">0</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="grid" id="productGrid" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Flash sale band -->
+    <section class="flash" id="flash" aria-labelledby="flashTitle">
+      <div class="container flash__inner">
+        <div class="flash__copy reveal">
+          <p class="eyebrow eyebrow--light">Limited time</p>
+          <h2 id="flashTitle">The mid-season <em>flash sale.</em></h2>
+          <p class="flash__lead">Up to 30% off selected coats, knits and blouses. When the timer runs out, prices return to full.</p>
+
+          <div class="timer" id="countdown" role="timer" aria-label="Time left in the sale">
+            <div class="timer__box"><strong id="cdHours">00</strong><span>Hours</span></div>
+            <div class="timer__box"><strong id="cdMinutes">00</strong><span>Mins</span></div>
+            <div class="timer__box"><strong id="cdSeconds">00</strong><span>Secs</span></div>
+          </div>
+
+          <a class="btn btn--light" href="#edit" data-filter-link="all">Shop all sale pieces <svg class="icon icon--sm"><use href="#i-arrow"/></svg></a>
+        </div>
+
+        <div class="flash__grid reveal" id="flashGrid"></div>
+      </div>
+    </section>
+
+    <!-- Journal -->
+    <section class="section" id="journal" aria-labelledby="journalTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">The journal</p>
+            <h2 id="journalTitle">Notes on dressing <em>slowly.</em></h2>
+          </div>
+          <a class="link-more" href="#journal">All stories <svg class="icon icon--sm"><use href="#i-arrow-up"/></svg></a>
+        </div>
+
+        <div class="posts">
+          <article class="post reveal">
+            <a class="post__media" href="#journal" aria-label="Read: A palette of cream, camel and cocoa">
+              <img src="assets/img/journal-3.webp" alt="Woman in a white tee holding flowers in soft sun" loading="lazy" width="500" height="400">
+            </a>
+            <p class="post__meta">Style notes · 4 min read</p>
+            <h3 class="post__title"><a href="#journal">A palette of cream, camel and cocoa</a></h3>
+            <p class="post__text">Why three warm neutrals can carry a whole wardrobe through the cold months — and how to combine them without looking flat.</p>
+          </article>
+
+          <article class="post reveal">
+            <a class="post__media" href="#journal" aria-label="Read: The case for owning fewer, better knits">
+              <img src="assets/img/journal-1.webp" alt="Portrait of a woman in warm natural light" loading="lazy" width="500" height="400">
+            </a>
+            <p class="post__meta">Knitwear · 6 min read</p>
+            <h3 class="post__title"><a href="#journal">The case for owning fewer, better knits</a></h3>
+            <p class="post__text">Our buyer on yarn weight, wash care, and the three winter jumpers that earned a permanent place on her rail.</p>
+          </article>
+
+          <article class="post reveal">
+            <a class="post__media" href="#journal" aria-label="Read: A weekend bag, packed light">
+              <img src="assets/img/journal-2.webp" alt="Pink backpack on a woman in a beige jumper outdoors" loading="lazy" width="500" height="400">
+            </a>
+            <p class="post__meta">Travel · 3 min read</p>
+            <h3 class="post__title"><a href="#journal">A weekend bag, packed light</a></h3>
+            <p class="post__text">Four pieces, one scarf, and everything else you actually need for two days out of the city.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section section--tight" aria-labelledby="newsTitle">
+      <div class="container">
+        <div class="news reveal">
+          <div class="news__copy">
+            <p class="eyebrow">The list</p>
+            <h2 id="newsTitle">First to know.<br><em>First to wear.</em></h2>
+            <p class="news__lead">Early access to new arrivals and private sales, about twice a month.</p>
+          </div>
+          <div class="news__form-wrap">
+            <form class="news__form" id="newsForm" novalidate>
+              <label class="sr-only" for="newsEmail">Email address</label>
+              <input id="newsEmail" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+              <button class="btn btn--primary" type="submit">Join the list</button>
+            </form>
+            <p class="news__note" id="newsNote">10% off your first order. Unsubscribe any time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand brand--light" href="#top" aria-label="Kora — back to top">
+          <span class="brand__word">kora</span><span class="brand__dot">.</span>
+        </a>
+        <p>A small studio shop for fewer, better pieces. Designed in Lisbon, made in small batches.</p>
+        <ul class="footer__social" aria-label="Social links">
+          <li><a href="#top">Instagram</a></li>
+          <li><a href="#top">Pinterest</a></li>
+          <li><a href="#top">TikTok</a></li>
+        </ul>
+      </div>
+
+      <nav class="footer__col" aria-label="Shop">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#edit" data-filter-link="all">New arrivals</a></li>
+          <li><a href="#edit" data-filter-link="outerwear">Outerwear</a></li>
+          <li><a href="#edit" data-filter-link="knitwear">Knitwear</a></li>
+          <li><a href="#flash">Sale</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Help">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#top">Shipping &amp; delivery</a></li>
+          <li><a href="#top">Returns &amp; exchanges</a></li>
+          <li><a href="#top">Size guide</a></li>
+          <li><a href="#top">Contact us</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h4>Visit</h4>
+        <address>
+          Rua das Flores 28<br>
+          1200-195 Lisbon, Portugal<br>
+          <a href="mailto:hello@kora.example">hello@kora.example</a><br>
+          Mon–Sat · 10:00–19:00
+        </address>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© 2026 Kora Studio. All rights reserved.</p>
+      <ul class="footer__pays" aria-label="Accepted payment methods">
+        <li>Visa</li><li>Mastercard</li><li>Amex</li><li>PayPal</li><li>Apple Pay</li>
+      </ul>
+      <p class="footer__version">Personal taste · v1</p>
+    </div>
+  </footer>
+
+  <!-- Scrim -->
+  <div class="scrim" id="scrim"></div>
+
+  <!-- Mobile nav drawer -->
+  <aside class="drawer drawer--left" id="navDrawer" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true">
+    <div class="drawer__head">
+      <span class="brand"><span class="brand__word">kora</span><span class="brand__dot">.</span></span>
+      <button class="icon-btn" data-close aria-label="Close menu"><svg class="icon"><use href="#i-close"/></svg></button>
+    </div>
+    <nav class="navdrawer" aria-label="Mobile">
+      <button class="navdrawer__link" data-filter-link="all" data-close>New in</button>
+      <button class="navdrawer__group" aria-expanded="false">Women <svg class="icon icon--xs"><use href="#i-caret"/></svg></button>
+      <div class="navdrawer__sub">
+        <button data-filter-link="tops" data-close>Tops &amp; blouses</button>
+        <button data-filter-link="outerwear" data-close>Outerwear</button>
+        <button data-filter-link="knitwear" data-close>Knitwear</button>
+        <button data-filter-link="essentials" data-close>Essentials</button>
+      </div>
+      <button class="navdrawer__group" aria-expanded="false">Men <svg class="icon icon--xs"><use href="#i-caret"/></svg></button>
+      <div class="navdrawer__sub">
+        <button data-filter-link="outerwear" data-close>Coats &amp; jackets</button>
+        <button data-filter-link="knitwear" data-close>Knitwear</button>
+        <button data-filter-link="essentials" data-close>Shirts</button>
+      </div>
+      <button class="navdrawer__link" data-filter-link="saved" data-close>Saved pieces</button>
+      <button class="navdrawer__link navdrawer__link--sale" data-filter-link="sale" data-close>The sale</button>
+      <button class="navdrawer__link" data-close data-goto="#journal">The journal</button>
+    </nav>
+    <div class="drawer__foot navdrawer__foot">
+      <p>Free shipping over $150<br>30-day easy returns</p>
+    </div>
+  </aside>
+
+  <!-- Cart drawer -->
+  <aside class="drawer drawer--right" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
+    <div class="drawer__head">
+      <h2 id="cartTitle">Your bag <span class="drawer__count" id="cartHeadCount"></span></h2>
+      <button class="icon-btn" data-close aria-label="Close bag"><svg class="icon"><use href="#i-close"/></svg></button>
+    </div>
+
+    <div class="ship">
+      <p id="shipMsg">Add $150.00 more for free shipping.</p>
+      <div class="ship__bar" role="progressbar" aria-label="Progress to free shipping" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="shipBar">
+        <span id="shipFill"></span>
+      </div>
+    </div>
+
+    <div class="cart-empty" id="cartEmpty" hidden>
+      <span class="cart-empty__icon"><svg class="icon"><use href="#i-bag"/></svg></span>
+      <h3>Your bag is empty</h3>
+      <p>Start with the pieces everyone is talking about this season.</p>
+      <button class="btn btn--primary" type="button" data-close data-goto="#edit">Explore the edit</button>
+    </div>
+
+    <ul class="cart-items" id="cartItems"></ul>
+
+    <div class="drawer__foot cart-foot" id="cartFoot">
+      <div class="cart-foot__row"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div>
+      <p class="cart-foot__note">Taxes and shipping are calculated at checkout.</p>
+      <button class="btn btn--primary btn--full" type="button" id="checkoutBtn">Checkout</button>
+      <button class="cart-foot__continue" type="button" data-close>or continue shopping</button>
+    </div>
+  </aside>
+
+  <!-- Quick view -->
+  <div class="modal" id="quickView" role="dialog" aria-modal="true" aria-labelledby="qvName" aria-hidden="true">
+    <div class="modal__card">
+      <button class="icon-btn modal__close" type="button" data-close aria-label="Close quick view"><svg class="icon"><use href="#i-close"/></svg></button>
+      <div class="qv__media"><img id="qvImg" src="" alt="" width="800" height="1000"></div>
+      <div class="qv__info">
+        <p class="eyebrow" id="qvCat"></p>
+        <h2 class="qv__name" id="qvName"></h2>
+        <div class="qv__price"><span id="qvPrice"></span><s id="qvCompare" hidden></s></div>
+        <p class="qv__desc" id="qvDesc"></p>
+
+        <span class="qv__label">Colour</span>
+        <div class="dots dots--lg" id="qvColors"></div>
+
+        <div class="qv__row">
+          <div class="qty" role="group" aria-label="Quantity">
+            <button type="button" id="qvMinus" aria-label="Decrease quantity"><svg class="icon icon--sm"><use href="#i-minus"/></svg></button>
+            <span id="qvQty" aria-live="polite">1</span>
+            <button type="button" id="qvPlus" aria-label="Increase quantity"><svg class="icon icon--sm"><use href="#i-plus"/></svg></button>
+          </div>
+          <button class="btn btn--primary qv__add" type="button" id="qvAdd">Add to bag</button>
+        </div>
+
+        <ul class="qv__perks">
+          <li><svg class="icon icon--xs"><use href="#i-check"/></svg> Free shipping over $150</li>
+          <li><svg class="icon icon--xs"><use href="#i-check"/></svg> 30-day free returns</li>
+          <li><svg class="icon icon--xs"><use href="#i-check"/></svg> Ships in 1–2 working days</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Search -->
+  <div class="search" id="searchPanel" role="dialog" aria-modal="true" aria-label="Search" aria-hidden="true">
+    <div class="search__box">
+      <div class="search__bar">
+        <svg class="icon"><use href="#i-search"/></svg>
+        <label class="sr-only" for="searchInput">Search pieces</label>
+        <input id="searchInput" type="search" placeholder="Search pieces and categories…" autocomplete="off">
+        <button class="icon-btn" type="button" data-close aria-label="Close search"><svg class="icon"><use href="#i-close"/></svg></button>
+      </div>
+      <p class="search__hint" id="searchHint">Try “trench”, “knit” or “blouse”.</p>
+      <div class="search__results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
